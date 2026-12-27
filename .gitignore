@@ -1,0 +1,29 @@
+# 가상환경, 캐시
+.venv/
+__pycache__/
+*.py[cod]
+
+# MediaPipe 모델 (SETUP.md에서 받음)
+models/*.task
+
+# 실행 기록·녹화 (사람 얼굴·몸이 찍힘)
+logs/
+recordings/
+captures/
+*.avi
+*.mp4
+*.npz
+*.bag
+
+# 사람·카메라 배치별 보정값
+arm_calib.json
+gripper_calib.json
+rs_axes.json
+
+# 평가 결과 (실행하면 생김)
+sim_results*.csv
+sim_summary*.json
+replay_results*.csv
+
+# 백업
+*.bak*
